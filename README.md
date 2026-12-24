@@ -50,9 +50,9 @@ temperature_converter.exe
 
 ## 8. Team Members
 
-1. Student Name 1
-2. Student Name 2
-3. Student Name 3
+1. Naphinnai J M
+2. Prajit V
+3. Parthasarathi S 
 
 ## 9. Output Screenshots
 
