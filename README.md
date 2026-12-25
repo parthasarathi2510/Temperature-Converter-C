@@ -48,6 +48,6 @@ temperature_converter.exe
 ./temperature_converter
 ```
 
-## 9. Output Screenshots
+## 8. Output Screenshots
 
 Program execution screenshots are provided in the Screenshots folder.
