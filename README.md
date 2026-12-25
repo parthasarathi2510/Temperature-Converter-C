@@ -48,12 +48,6 @@ temperature_converter.exe
 ./temperature_converter
 ```
 
-## 8. Team Members
-
-1. Naphinnai J M
-2. Prajit V
-3. Parthasarathi S 
-
 ## 9. Output Screenshots
 
 Program execution screenshots are provided in the Screenshots folder.
